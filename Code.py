@@ -42,11 +42,13 @@ def calculate_gratuity(hire_date, end_date, basic_wage, reason='termination'):
 
 # بيانات الموظف
 amount, years, months, days = calculate_gratuity(
-    '2021-03-16',
-    '2026-12-31',
-    8050,
-    'resignation'
-)
+st.date_input = hire_date('تاريخ التعيين') 
+st.date_input = end_date('تاريخ نهاية الخدمة')
+basic_wage = st.number_inbut(' الراتب الاساسي')
+housing_allowance = st.number_inbut(' بدل السكن')
+other_allowance = st.number_inbut(' البدلات الأخرى')
+total_wage = basic_wage + housing_allowance + other_allowance
+reason = st.selectbox('سبب الإنهاء') ['resignation','end_of_contract']
 
 # عرض النتائج
 st.write("--------------------------------")
