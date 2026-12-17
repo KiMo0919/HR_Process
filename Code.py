@@ -1,4 +1,5 @@
 
+import streamlit as st
 from datetime import datetime
 from dateutil.relativedelta import relativedelta
 
@@ -48,10 +49,10 @@ amount, years, months, days = calculate_gratuity(
 )
 
 # عرض النتائج
-print("--------------------------------")
-print("     حساب مكافأة نهاية الخدمة")
-print("--------------------------------")
-print(f"مدة الخدمة: {years} سنة و {months} شهر و {days} يوم")
-print(f"الراتب الأساسي: 8,050 ريال")
-print(f"مكافأة نهاية الخدمة: {amount:,.2f} ريال")
-print("--------------------------------")
+st.write("--------------------------------")
+st.write("     حساب مكافأة نهاية الخدمة")
+st.write("--------------------------------")
+st.write(f"مدة الخدمة: {years} سنة و {months} شهر و {days} يوم")
+st.write(f"الراتب الأساسي: 8,050 ريال")
+st.write(f"مكافأة نهاية الخدمة: {amount:,.2f} ريال")
+st.write("--------------------------------")
